@@ -13,6 +13,7 @@ We build tools and services that help mental health professionals grow their pra
 <!-- BLOG-POST-LIST:START -->
 | Date | Post |
 | --- | --- |
+| Nov 2026 | [**Who Owns Your Therapy Website? A Control Checklist**](https://kopplamarketing.com/blog/who-owns-your-therapy-website/) |
 | Oct 2026 | [**Answer Engine Optimization for Therapists**](https://kopplamarketing.com/blog/answer-engine-optimization-for-therapists/) |
 | Sep 2026 | [**Psychology Today Referrals Down? Track These 4 Numbers**](https://kopplamarketing.com/blog/psychology-today-referrals-down-2026/) |
 | Jun 2026 | [**How to Optimize Your Therapy Website for AI Search Queries (2026 Guide)**](https://kopplamarketing.com/blog/optimize-therapy-website-for-ai-search-queries/) |
@@ -22,5 +23,4 @@ We build tools and services that help mental health professionals grow their pra
 | Apr 2026 | [**Local SEO for Therapists: Schema &amp; NAP Setup**](https://kopplamarketing.com/blog/therapist-local-seo-google-business-profile-schema/) |
 | Mar 2026 | [**Therapist SEO: Why Search Volume Is the Wrong Metric**](https://kopplamarketing.com/blog/therapist-seo-content-strategy-beyond-keywords/) |
 | Feb 2026 | [**The Color Science Behind Therapist Websites**](https://kopplamarketing.com/blog/color-science-therapist-website-design-oklch/) |
-| Feb 2026 | [**Build a Client Pipeline You Control as a Therapist**](https://kopplamarketing.com/blog/build-client-pipeline-therapists/) |
 <!-- BLOG-POST-LIST:END -->
